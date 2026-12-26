@@ -1,0 +1,29 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.vite/
+
+# Secrets — never commit real environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Runtime data (local JSON store, SQLite activity log, uploads)
+backend/data/
+backend/data-backup-smoke/
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs and OS/editor noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
